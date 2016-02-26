@@ -29,3 +29,5 @@ comments
 likes
 tiled-gallery
 ```
+
+Expanded examples and code [here](https://gist.github.com/rveitch/a505f79016cc38407a99).
